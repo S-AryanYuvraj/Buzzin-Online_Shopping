@@ -33,9 +33,9 @@ const AUTH_IMAGES = [
   "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2015&auto=format&fit=crop"
 ];
 const AUTH_TEXTS = [
-  { title: "Unlock the Marketplace.", subtitle: "Connect with top sellers and find exactly what you need." },
-  { title: "Trending Discoveries.", subtitle: "Stay ahead of the curve with our curated daily drops." },
-  { title: "Join the Buzzin Hive.", subtitle: "Experience shopping redefined. Smooth, secure, and fast." }
+  { title: "Buy and sell in one place.", subtitle: "Browse products from sellers, or list your own." },
+  { title: "New products every day.", subtitle: "Sellers add listings with photos, prices and stock." },
+  { title: "Checkout with Razorpay.", subtitle: "Pay online, and the server checks the payment signature." }
 ];
 
 export default function App() {
@@ -313,7 +313,7 @@ export default function App() {
             </div>
             <CardTitle className="text-3xl font-black tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-primary to-purple-400">Buzzin</CardTitle>
             <p className="text-sm font-medium text-muted-foreground mt-2">
-              {authMode === "login" ? "Welcome back. Access your account." : "Start your ecommerce journey today."}
+              {authMode === "login" ? "Welcome back. Access your account." : "Create an account to start shopping."}
             </p>
           </CardHeader>
           <CardContent>
@@ -442,12 +442,12 @@ export default function App() {
         <div className="absolute inset-0 flex items-center z-10">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 w-full">
             <div className="max-w-lg space-y-6 animate-in slide-in-from-bottom-8 duration-700 fade-in-0">
-              <Badge className="bg-primary/20 text-primary border-primary/30 py-1.5 px-4 text-xs tracking-wider rounded-full backdrop-blur-sm">NEW TRENDS</Badge>
+              <Badge className="bg-primary/20 text-primary border-primary/30 py-1.5 px-4 text-xs tracking-wider rounded-full backdrop-blur-sm">NEW LISTINGS</Badge>
               <h1 className="text-4xl sm:text-6xl font-black tracking-tighter text-white drop-shadow-xl leading-tight">
-                Discover the <br/><span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-purple-300 drop-shadow-none">Extraordinary.</span>
+                Find something <br/><span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-purple-300 drop-shadow-none">you like.</span>
               </h1>
               <p className="text-lg text-gray-300 font-medium drop-shadow-md max-w-md">
-                Explore top trends, exclusive deals, and premium products curated just for you at Buzzin.
+                Browse what sellers have listed on Buzzin, add items to your cart, and pay with Razorpay.
               </p>
               <div className="pt-2">
                 <Button size="lg" className="rounded-full shadow-[0_0_20px_rgba(233,30,99,0.4)] hover:shadow-[0_0_30px_rgba(233,30,99,0.7)] hover:-translate-y-1 transition-all px-8 text-md font-bold" onClick={() => window.scrollTo({top: 500, behavior: 'smooth'})}>
