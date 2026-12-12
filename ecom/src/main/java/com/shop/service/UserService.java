@@ -24,9 +24,9 @@ public class UserService{
     public User register(User u){
 
         u.setPassword(passencode.encode(u.getPassword()));
-        if (u.getRole() == null || u.getRole().isEmpty()) {
-            u.setRole("USER");
-        }
+        // Registration never grants a caller-chosen role. Admin accounts
+        // are provisioned outside the public register endpoint.
+        u.setRole("USER");
        return ur.save(u);
     }
 

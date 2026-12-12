@@ -31,3 +31,8 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Secrets: never commit real environment files
+.env
+.env.*
+!.env.example
